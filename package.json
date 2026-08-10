@@ -1,6 +1,6 @@
 {
   "name": "obsidian-nodebook",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Render nodeBook CNL knowledge graphs from ```nodeBook code fences: interactive concept maps, morphs, inference, containment view, and Petri-net token simulation",
   "license": "AGPL-3.0-only",
   "author": "gnowgi",
@@ -15,7 +15,7 @@
     "dev": "node build.mjs --watch"
   },
   "dependencies": {
-    "@nodebook/dom": "^0.10.0",
+    "@nodebook/dom": "^0.11.0",
     "@nodebook/core": "^0.2.0"
   },
   "devDependencies": {
